@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 73 (Easy: 24, Medium: 35, Hard: 14)
+Solved: 74 (Easy: 25, Medium: 35, Hard: 14)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -53,6 +53,7 @@ Solved: 73 (Easy: 24, Medium: 35, Hard: 14)
 | 3551 | [Minimum Swaps to Sort by Digit Sum](3551-minimum-swaps-to-sort-by-digit-sum/) | Medium | 2026-11-29 |
 | 3882 | [Minimum XOR Path in a Grid](3882-minimum-xor-path-in-a-grid/) | Medium | 2026-11-29 |
 | 1569 | [Number of Ways to Reorder Array to Get Same BST](1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard | 2026-11-29 |
+| 2076 | [Process Restricted Friend Requests](2076-process-restricted-friend-requests/) | Hard | 2026-11-29 |
 | 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-11-29 |
 | 1352 | [Product of the Last K Numbers](1352-product-of-the-last-k-numbers/) | Medium | 2026-11-29 |
 | 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array/) | Easy | 2026-11-29 |
@@ -78,5 +79,5 @@ Solved: 73 (Easy: 24, Medium: 35, Hard: 14)
 | 125 | [Valid Palindrome](125-valid-palindrome/) | Easy | 2026-11-29 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-11-29 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-11-29 |
-| 2076 | [Process Restricted Friend Requests](2076-process-restricted-friend-requests/) | Hard | 2026-11-29 |
+| 104 | [Maximum Depth of Binary Tree](104-maximum-depth-of-binary-tree/) | Easy | 2026-11-29 |
 <!-- LEETHUB:TABLE:END -->
