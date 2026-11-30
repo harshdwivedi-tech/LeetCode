@@ -2,11 +2,12 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 75 (Easy: 25, Medium: 36, Hard: 14)
+Solved: 76 (Easy: 26, Medium: 36, Hard: 14)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
 | 2 | [Add Two Numbers](2-add-two-numbers/) | Medium | 2026-11-30 |
+| 1357 | [Apply Discount Every n Orders](1357-apply-discount-every-n-orders/) | Medium | 2026-11-30 |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard | 2026-11-30 |
 | 224 | [Basic Calculator](224-basic-calculator/) | Hard | 2026-11-30 |
 | 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-11-30 |
@@ -80,5 +81,5 @@ Solved: 75 (Easy: 25, Medium: 36, Hard: 14)
 | 125 | [Valid Palindrome](125-valid-palindrome/) | Easy | 2026-11-30 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-11-30 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-11-30 |
-| 1357 | [Apply Discount Every n Orders](1357-apply-discount-every-n-orders/) | Medium | 2026-11-30 |
+| 100 | [Same Tree](100-same-tree/) | Easy | 2026-11-30 |
 <!-- LEETHUB:TABLE:END -->
