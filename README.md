@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 77 (Easy: 26, Medium: 37, Hard: 14)
+Solved: 78 (Easy: 27, Medium: 37, Hard: 14)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -79,8 +79,9 @@ Solved: 77 (Easy: 26, Medium: 37, Hard: 14)
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-01 |
 | 3665 | [Twisted Mirror Path Count](3665-twisted-mirror-path-count/) | Medium | 2026-12-01 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-01 |
+| 1201 | [Ugly Number III](1201-ugly-number-iii/) | Medium | 2026-12-01 |
 | 125 | [Valid Palindrome](125-valid-palindrome/) | Easy | 2026-12-01 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-01 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-01 |
-| 1201 | [Ugly Number III](1201-ugly-number-iii/) | Medium | 2026-12-01 |
+| 226 | [Invert Binary Tree](226-invert-binary-tree/) | Easy | 2026-12-01 |
 <!-- LEETHUB:TABLE:END -->
