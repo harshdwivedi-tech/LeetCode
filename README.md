@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 79 (Easy: 27, Medium: 38, Hard: 14)
+Solved: 80 (Easy: 28, Medium: 38, Hard: 14)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -71,6 +71,7 @@ Solved: 79 (Easy: 27, Medium: 38, Hard: 14)
 | 100 | [Same Tree](100-same-tree/) | Easy | 2026-12-02 |
 | 73 | [Set Matrix Zeroes](73-set-matrix-zeroes/) | Medium | 2026-12-02 |
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | 2026-12-02 |
+| 1202 | [Smallest String With Swaps](1202-smallest-string-with-swaps/) | Medium | 2026-12-02 |
 | 3934 | [Smallest Unique Subarray](3934-smallest-unique-subarray/) | Hard | 2026-12-02 |
 | 54 | [Spiral Matrix](54-spiral-matrix/) | Medium | 2026-12-02 |
 | 3360 | [Stone Removal Game](3360-stone-removal-game/) | Easy | 2026-12-02 |
@@ -84,5 +85,5 @@ Solved: 79 (Easy: 27, Medium: 38, Hard: 14)
 | 125 | [Valid Palindrome](125-valid-palindrome/) | Easy | 2026-12-02 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-02 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-02 |
-| 1202 | [Smallest String With Swaps](1202-smallest-string-with-swaps/) | Medium | 2026-12-02 |
+| 101 | [Symmetric Tree](101-symmetric-tree/) | Easy | 2026-12-02 |
 <!-- LEETHUB:TABLE:END -->
