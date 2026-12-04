@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 82 (Easy: 28, Medium: 40, Hard: 14)
+Solved: 83 (Easy: 28, Medium: 41, Hard: 14)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -14,6 +14,7 @@ Solved: 82 (Easy: 28, Medium: 40, Hard: 14)
 | 122 | [Best Time to Buy and Sell Stock II](122-best-time-to-buy-and-sell-stock-ii/) | Medium | 2026-12-04 |
 | 135 | [Candy](135-candy/) | Hard | 2026-12-04 |
 | 3693 | [Climbing Stairs II](3693-climbing-stairs-ii/) | Medium | 2026-12-04 |
+| 106 | [Construct Binary Tree from Inorder and Postorder Traversal](106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium | 2026-12-04 |
 | 105 | [Construct Binary Tree from Preorder and Inorder Traversal](105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium | 2026-12-04 |
 | 219 | [Contains Duplicate II](219-contains-duplicate-ii/) | Easy | 2026-12-04 |
 | 138 | [Copy List with Random Pointer](138-copy-list-with-random-pointer/) | Medium | 2026-12-04 |
@@ -87,5 +88,5 @@ Solved: 82 (Easy: 28, Medium: 40, Hard: 14)
 | 125 | [Valid Palindrome](125-valid-palindrome/) | Easy | 2026-12-04 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-04 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-04 |
-| 106 | [Construct Binary Tree from Inorder and Postorder Traversal](106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium | 2026-12-04 |
+| 909 | [Snakes and Ladders](909-snakes-and-ladders/) | Medium | 2026-12-04 |
 <!-- LEETHUB:TABLE:END -->
