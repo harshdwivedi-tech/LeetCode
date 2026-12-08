@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 86 (Easy: 28, Medium: 44, Hard: 14)
+Solved: 87 (Easy: 28, Medium: 45, Hard: 14)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -47,6 +47,7 @@ Solved: 86 (Easy: 28, Medium: 44, Hard: 14)
 | 21 | [Merge Two Sorted Lists](21-merge-two-sorted-lists/) | Easy | 2026-12-08 |
 | 155 | [Min Stack](155-min-stack/) | Medium | 2026-12-08 |
 | 921 | [Minimum Add to Make Parentheses Valid](921-minimum-add-to-make-parentheses-valid/) | Medium | 2026-12-08 |
+| 2256 | [Minimum Average Difference](2256-minimum-average-difference/) | Medium | 2026-12-08 |
 | 2911 | [Minimum Changes to Make K Semi-palindromes](2911-minimum-changes-to-make-k-semi-palindromes/) | Hard | 2026-12-08 |
 | 433 | [Minimum Genetic Mutation](433-minimum-genetic-mutation/) | Medium | 2026-12-08 |
 | 1541 | [Minimum Insertions to Balance a Parentheses String](1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium | 2026-12-08 |
@@ -91,5 +92,5 @@ Solved: 86 (Easy: 28, Medium: 44, Hard: 14)
 | 125 | [Valid Palindrome](125-valid-palindrome/) | Easy | 2026-12-08 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-08 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-08 |
-| 2256 | [Minimum Average Difference](2256-minimum-average-difference/) | Medium | 2026-12-08 |
+| 114 | [Flatten Binary Tree to Linked List](114-flatten-binary-tree-to-linked-list/) | Medium | 2026-12-08 |
 <!-- LEETHUB:TABLE:END -->
