@@ -2,98 +2,99 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 90 (Easy: 29, Medium: 47, Hard: 14)
+Solved: 91 (Easy: 29, Medium: 48, Hard: 14)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
-| 2 | [Add Two Numbers](2-add-two-numbers/) | Medium | 2026-12-13 |
-| 1357 | [Apply Discount Every n Orders](1357-apply-discount-every-n-orders/) | Medium | 2026-12-13 |
-| 2897 | [Apply Operations on Array to Maximize Sum of Squares](2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard | 2026-12-13 |
-| 224 | [Basic Calculator](224-basic-calculator/) | Hard | 2026-12-13 |
-| 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-12-13 |
-| 122 | [Best Time to Buy and Sell Stock II](122-best-time-to-buy-and-sell-stock-ii/) | Medium | 2026-12-13 |
-| 135 | [Candy](135-candy/) | Hard | 2026-12-13 |
-| 3693 | [Climbing Stairs II](3693-climbing-stairs-ii/) | Medium | 2026-12-13 |
-| 106 | [Construct Binary Tree from Inorder and Postorder Traversal](106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium | 2026-12-13 |
-| 105 | [Construct Binary Tree from Preorder and Inorder Traversal](105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium | 2026-12-13 |
-| 219 | [Contains Duplicate II](219-contains-duplicate-ii/) | Easy | 2026-12-13 |
-| 138 | [Copy List with Random Pointer](138-copy-list-with-random-pointer/) | Medium | 2026-12-13 |
-| 3619 | [Count Islands With Total Value Divisible by K](3619-count-islands-with-total-value-divisible-by-k/) | Medium | 2026-12-13 |
-| 3420 | [Count Non-Decreasing Subarrays After K Operations](3420-count-non-decreasing-subarrays-after-k-operations/) | Hard | 2026-12-13 |
-| 1267 | [Count Servers that Communicate](1267-count-servers-that-communicate/) | Medium | 2026-12-13 |
-| 3963 | [Create Grid With Exactly One Path](3963-create-grid-with-exactly-one-path/) | Easy | 2026-12-13 |
-| 3331 | [Find Subtree Sizes After Changes](3331-find-subtree-sizes-after-changes/) | Medium | 2026-12-13 |
-| 2089 | [Find Target Indices After Sorting Array](2089-find-target-indices-after-sorting-array/) | Easy | 2026-12-13 |
-| 1385 | [Find the Distance Value Between Two Arrays](1385-find-the-distance-value-between-two-arrays/) | Easy | 2026-12-13 |
-| 28 | [Find the Index of the First Occurrence in a String](28-find-the-index-of-the-first-occurrence-in-a-string/) | Easy | 2026-12-13 |
-| 114 | [Flatten Binary Tree to Linked List](114-flatten-binary-tree-to-linked-list/) | Medium | 2026-12-13 |
-| 289 | [Game of Life](289-game-of-life/) | Medium | 2026-12-13 |
-| 134 | [Gas Station](134-gas-station/) | Medium | 2026-12-13 |
-| 274 | [H-Index](274-h-index/) | Medium | 2026-12-13 |
-| 380 | [Insert Delete GetRandom O(1)](380-insert-delete-getrandom-o1/) | Medium | 2026-12-13 |
-| 226 | [Invert Binary Tree](226-invert-binary-tree/) | Easy | 2026-12-13 |
-| 392 | [Is Subsequence](392-is-subsequence/) | Easy | 2026-12-13 |
-| 55 | [Jump Game](55-jump-game/) | Medium | 2026-12-13 |
-| 45 | [Jump Game II](45-jump-game-ii/) | Medium | 2026-12-13 |
-| 141 | [Linked List Cycle](141-linked-list-cycle/) | Easy | 2026-12-13 |
-| 14 | [Longest Common Prefix](14-longest-common-prefix/) | Easy | 2026-12-13 |
-| 128 | [Longest Consecutive Sequence](128-longest-consecutive-sequence/) | Medium | 2026-12-13 |
-| 3105 | [Longest Strictly Increasing or Strictly Decreasing Subarray](3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy | 2026-12-13 |
-| 169 | [Majority Element](169-majority-element/) | Easy | 2026-12-13 |
-| 3041 | [Maximize Consecutive Elements in an Array After Modification](3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard | 2026-12-13 |
-| 104 | [Maximum Depth of Binary Tree](104-maximum-depth-of-binary-tree/) | Easy | 2026-12-13 |
-| 3946 | [Maximum Number of Items From Sale I](3946-maximum-number-of-items-from-sale-i/) | Medium | 2026-12-13 |
-| 3947 | [Maximum Number of Items From Sale II](3947-maximum-number-of-items-from-sale-ii/) | Medium | 2026-12-13 |
-| 3732 | [Maximum Product of Three Elements After One Replacement](3732-maximum-product-of-three-elements-after-one-replacement/) | Medium | 2026-12-13 |
-| 88 | [Merge Sorted Array](88-merge-sorted-array/) | Easy | 2026-12-13 |
-| 21 | [Merge Two Sorted Lists](21-merge-two-sorted-lists/) | Easy | 2026-12-13 |
-| 155 | [Min Stack](155-min-stack/) | Medium | 2026-12-13 |
-| 921 | [Minimum Add to Make Parentheses Valid](921-minimum-add-to-make-parentheses-valid/) | Medium | 2026-12-13 |
-| 2256 | [Minimum Average Difference](2256-minimum-average-difference/) | Medium | 2026-12-13 |
-| 2911 | [Minimum Changes to Make K Semi-palindromes](2911-minimum-changes-to-make-k-semi-palindromes/) | Hard | 2026-12-13 |
-| 433 | [Minimum Genetic Mutation](433-minimum-genetic-mutation/) | Medium | 2026-12-13 |
-| 1541 | [Minimum Insertions to Balance a Parentheses String](1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium | 2026-12-13 |
-| 453 | [Minimum Moves to Equal Array Elements](453-minimum-moves-to-equal-array-elements/) | Medium | 2026-12-13 |
-| 2914 | [Minimum Number of Changes to Make Binary String Beautiful](2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium | 2026-12-13 |
-| 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard | 2026-12-13 |
-| 3364 | [Minimum Positive Sum Subarray ](3364-minimum-positive-sum-subarray/) | Easy | 2026-12-13 |
-| 2567 | [Minimum Score by Changing Two Elements](2567-minimum-score-by-changing-two-elements/) | Medium | 2026-12-13 |
-| 2333 | [Minimum Sum of Squared Difference](2333-minimum-sum-of-squared-difference/) | Medium | 2026-12-13 |
-| 3551 | [Minimum Swaps to Sort by Digit Sum](3551-minimum-swaps-to-sort-by-digit-sum/) | Medium | 2026-12-13 |
-| 3882 | [Minimum XOR Path in a Grid](3882-minimum-xor-path-in-a-grid/) | Medium | 2026-12-13 |
-| 1569 | [Number of Ways to Reorder Array to Get Same BST](1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard | 2026-12-13 |
-| 2076 | [Process Restricted Friend Requests](2076-process-restricted-friend-requests/) | Hard | 2026-12-13 |
-| 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-12-13 |
-| 1352 | [Product of the Last K Numbers](1352-product-of-the-last-k-numbers/) | Medium | 2026-12-13 |
-| 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array/) | Easy | 2026-12-13 |
-| 80 | [Remove Duplicates from Sorted Array II](80-remove-duplicates-from-sorted-array-ii/) | Medium | 2026-12-13 |
-| 82 | [Remove Duplicates from Sorted List II](82-remove-duplicates-from-sorted-list-ii/) | Medium | 2026-12-13 |
-| 27 | [Remove Element](27-remove-element/) | Easy | 2026-12-13 |
-| 301 | [Remove Invalid Parentheses](301-remove-invalid-parentheses/) | Hard | 2026-12-13 |
-| 1021 | [Remove Outermost Parentheses](1021-remove-outermost-parentheses/) | Easy | 2026-12-13 |
-| 3561 | [Resulting String After Adjacent Removals](3561-resulting-string-after-adjacent-removals/) | Medium | 2026-12-13 |
-| 151 | [Reverse Words in a String](151-reverse-words-in-a-string/) | Medium | 2026-12-13 |
-| 13 | [Roman to Integer](13-roman-to-integer/) | Easy | 2026-12-13 |
-| 189 | [Rotate Array](189-rotate-array/) | Medium | 2026-12-13 |
-| 100 | [Same Tree](100-same-tree/) | Easy | 2026-12-13 |
-| 73 | [Set Matrix Zeroes](73-set-matrix-zeroes/) | Medium | 2026-12-13 |
-| 3970 | [Shortest Path With At Most K Consecutive Identical Characters](3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | 2026-12-13 |
-| 1202 | [Smallest String With Swaps](1202-smallest-string-with-swaps/) | Medium | 2026-12-13 |
-| 3934 | [Smallest Unique Subarray](3934-smallest-unique-subarray/) | Hard | 2026-12-13 |
-| 909 | [Snakes and Ladders](909-snakes-and-ladders/) | Medium | 2026-12-13 |
-| 54 | [Spiral Matrix](54-spiral-matrix/) | Medium | 2026-12-13 |
-| 3360 | [Stone Removal Game](3360-stone-removal-game/) | Easy | 2026-12-13 |
-| 3983 | [Subsequence After One Replacement](3983-subsequence-after-one-replacement/) | Medium | 2026-12-13 |
-| 3886 | [Sum of Sortable Integers](3886-sum-of-sortable-integers/) | Hard | 2026-12-13 |
-| 2778 | [Sum of Squares of Special Elements ](2778-sum-of-squares-of-special-elements/) | Easy | 2026-12-13 |
-| 101 | [Symmetric Tree](101-symmetric-tree/) | Easy | 2026-12-13 |
-| 68 | [Text Justification](68-text-justification/) | Hard | 2026-12-13 |
-| 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-13 |
-| 3665 | [Twisted Mirror Path Count](3665-twisted-mirror-path-count/) | Medium | 2026-12-13 |
-| 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-13 |
-| 1201 | [Ugly Number III](1201-ugly-number-iii/) | Medium | 2026-12-13 |
-| 125 | [Valid Palindrome](125-valid-palindrome/) | Easy | 2026-12-13 |
-| 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-13 |
-| 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-13 |
-| 1844 | [Replace All Digits with Characters](1844-replace-all-digits-with-characters/) | Easy | 2026-12-13 |
+| 2 | [Add Two Numbers](2-add-two-numbers/) | Medium | 2026-12-15 |
+| 1357 | [Apply Discount Every n Orders](1357-apply-discount-every-n-orders/) | Medium | 2026-12-15 |
+| 2897 | [Apply Operations on Array to Maximize Sum of Squares](2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard | 2026-12-15 |
+| 224 | [Basic Calculator](224-basic-calculator/) | Hard | 2026-12-15 |
+| 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-12-15 |
+| 122 | [Best Time to Buy and Sell Stock II](122-best-time-to-buy-and-sell-stock-ii/) | Medium | 2026-12-15 |
+| 135 | [Candy](135-candy/) | Hard | 2026-12-15 |
+| 3693 | [Climbing Stairs II](3693-climbing-stairs-ii/) | Medium | 2026-12-15 |
+| 106 | [Construct Binary Tree from Inorder and Postorder Traversal](106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium | 2026-12-15 |
+| 105 | [Construct Binary Tree from Preorder and Inorder Traversal](105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium | 2026-12-15 |
+| 219 | [Contains Duplicate II](219-contains-duplicate-ii/) | Easy | 2026-12-15 |
+| 138 | [Copy List with Random Pointer](138-copy-list-with-random-pointer/) | Medium | 2026-12-15 |
+| 3619 | [Count Islands With Total Value Divisible by K](3619-count-islands-with-total-value-divisible-by-k/) | Medium | 2026-12-15 |
+| 3420 | [Count Non-Decreasing Subarrays After K Operations](3420-count-non-decreasing-subarrays-after-k-operations/) | Hard | 2026-12-15 |
+| 1267 | [Count Servers that Communicate](1267-count-servers-that-communicate/) | Medium | 2026-12-15 |
+| 3963 | [Create Grid With Exactly One Path](3963-create-grid-with-exactly-one-path/) | Easy | 2026-12-15 |
+| 3331 | [Find Subtree Sizes After Changes](3331-find-subtree-sizes-after-changes/) | Medium | 2026-12-15 |
+| 2089 | [Find Target Indices After Sorting Array](2089-find-target-indices-after-sorting-array/) | Easy | 2026-12-15 |
+| 1385 | [Find the Distance Value Between Two Arrays](1385-find-the-distance-value-between-two-arrays/) | Easy | 2026-12-15 |
+| 28 | [Find the Index of the First Occurrence in a String](28-find-the-index-of-the-first-occurrence-in-a-string/) | Easy | 2026-12-15 |
+| 114 | [Flatten Binary Tree to Linked List](114-flatten-binary-tree-to-linked-list/) | Medium | 2026-12-15 |
+| 289 | [Game of Life](289-game-of-life/) | Medium | 2026-12-15 |
+| 134 | [Gas Station](134-gas-station/) | Medium | 2026-12-15 |
+| 274 | [H-Index](274-h-index/) | Medium | 2026-12-15 |
+| 380 | [Insert Delete GetRandom O(1)](380-insert-delete-getrandom-o1/) | Medium | 2026-12-15 |
+| 226 | [Invert Binary Tree](226-invert-binary-tree/) | Easy | 2026-12-15 |
+| 392 | [Is Subsequence](392-is-subsequence/) | Easy | 2026-12-15 |
+| 55 | [Jump Game](55-jump-game/) | Medium | 2026-12-15 |
+| 45 | [Jump Game II](45-jump-game-ii/) | Medium | 2026-12-15 |
+| 141 | [Linked List Cycle](141-linked-list-cycle/) | Easy | 2026-12-15 |
+| 14 | [Longest Common Prefix](14-longest-common-prefix/) | Easy | 2026-12-15 |
+| 128 | [Longest Consecutive Sequence](128-longest-consecutive-sequence/) | Medium | 2026-12-15 |
+| 3105 | [Longest Strictly Increasing or Strictly Decreasing Subarray](3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy | 2026-12-15 |
+| 169 | [Majority Element](169-majority-element/) | Easy | 2026-12-15 |
+| 3041 | [Maximize Consecutive Elements in an Array After Modification](3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard | 2026-12-15 |
+| 104 | [Maximum Depth of Binary Tree](104-maximum-depth-of-binary-tree/) | Easy | 2026-12-15 |
+| 3946 | [Maximum Number of Items From Sale I](3946-maximum-number-of-items-from-sale-i/) | Medium | 2026-12-15 |
+| 3947 | [Maximum Number of Items From Sale II](3947-maximum-number-of-items-from-sale-ii/) | Medium | 2026-12-15 |
+| 3732 | [Maximum Product of Three Elements After One Replacement](3732-maximum-product-of-three-elements-after-one-replacement/) | Medium | 2026-12-15 |
+| 88 | [Merge Sorted Array](88-merge-sorted-array/) | Easy | 2026-12-15 |
+| 21 | [Merge Two Sorted Lists](21-merge-two-sorted-lists/) | Easy | 2026-12-15 |
+| 155 | [Min Stack](155-min-stack/) | Medium | 2026-12-15 |
+| 921 | [Minimum Add to Make Parentheses Valid](921-minimum-add-to-make-parentheses-valid/) | Medium | 2026-12-15 |
+| 2256 | [Minimum Average Difference](2256-minimum-average-difference/) | Medium | 2026-12-15 |
+| 2911 | [Minimum Changes to Make K Semi-palindromes](2911-minimum-changes-to-make-k-semi-palindromes/) | Hard | 2026-12-15 |
+| 433 | [Minimum Genetic Mutation](433-minimum-genetic-mutation/) | Medium | 2026-12-15 |
+| 1541 | [Minimum Insertions to Balance a Parentheses String](1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium | 2026-12-15 |
+| 453 | [Minimum Moves to Equal Array Elements](453-minimum-moves-to-equal-array-elements/) | Medium | 2026-12-15 |
+| 2914 | [Minimum Number of Changes to Make Binary String Beautiful](2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium | 2026-12-15 |
+| 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard | 2026-12-15 |
+| 3364 | [Minimum Positive Sum Subarray ](3364-minimum-positive-sum-subarray/) | Easy | 2026-12-15 |
+| 2567 | [Minimum Score by Changing Two Elements](2567-minimum-score-by-changing-two-elements/) | Medium | 2026-12-15 |
+| 2333 | [Minimum Sum of Squared Difference](2333-minimum-sum-of-squared-difference/) | Medium | 2026-12-15 |
+| 3551 | [Minimum Swaps to Sort by Digit Sum](3551-minimum-swaps-to-sort-by-digit-sum/) | Medium | 2026-12-15 |
+| 3882 | [Minimum XOR Path in a Grid](3882-minimum-xor-path-in-a-grid/) | Medium | 2026-12-15 |
+| 1569 | [Number of Ways to Reorder Array to Get Same BST](1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard | 2026-12-15 |
+| 2076 | [Process Restricted Friend Requests](2076-process-restricted-friend-requests/) | Hard | 2026-12-15 |
+| 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-12-15 |
+| 1352 | [Product of the Last K Numbers](1352-product-of-the-last-k-numbers/) | Medium | 2026-12-15 |
+| 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array/) | Easy | 2026-12-15 |
+| 80 | [Remove Duplicates from Sorted Array II](80-remove-duplicates-from-sorted-array-ii/) | Medium | 2026-12-15 |
+| 82 | [Remove Duplicates from Sorted List II](82-remove-duplicates-from-sorted-list-ii/) | Medium | 2026-12-15 |
+| 27 | [Remove Element](27-remove-element/) | Easy | 2026-12-15 |
+| 301 | [Remove Invalid Parentheses](301-remove-invalid-parentheses/) | Hard | 2026-12-15 |
+| 1021 | [Remove Outermost Parentheses](1021-remove-outermost-parentheses/) | Easy | 2026-12-15 |
+| 1844 | [Replace All Digits with Characters](1844-replace-all-digits-with-characters/) | Easy | 2026-12-15 |
+| 3561 | [Resulting String After Adjacent Removals](3561-resulting-string-after-adjacent-removals/) | Medium | 2026-12-15 |
+| 151 | [Reverse Words in a String](151-reverse-words-in-a-string/) | Medium | 2026-12-15 |
+| 13 | [Roman to Integer](13-roman-to-integer/) | Easy | 2026-12-15 |
+| 189 | [Rotate Array](189-rotate-array/) | Medium | 2026-12-15 |
+| 100 | [Same Tree](100-same-tree/) | Easy | 2026-12-15 |
+| 73 | [Set Matrix Zeroes](73-set-matrix-zeroes/) | Medium | 2026-12-15 |
+| 3970 | [Shortest Path With At Most K Consecutive Identical Characters](3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | 2026-12-15 |
+| 1202 | [Smallest String With Swaps](1202-smallest-string-with-swaps/) | Medium | 2026-12-15 |
+| 3934 | [Smallest Unique Subarray](3934-smallest-unique-subarray/) | Hard | 2026-12-15 |
+| 909 | [Snakes and Ladders](909-snakes-and-ladders/) | Medium | 2026-12-15 |
+| 54 | [Spiral Matrix](54-spiral-matrix/) | Medium | 2026-12-15 |
+| 3360 | [Stone Removal Game](3360-stone-removal-game/) | Easy | 2026-12-15 |
+| 3983 | [Subsequence After One Replacement](3983-subsequence-after-one-replacement/) | Medium | 2026-12-15 |
+| 3886 | [Sum of Sortable Integers](3886-sum-of-sortable-integers/) | Hard | 2026-12-15 |
+| 2778 | [Sum of Squares of Special Elements ](2778-sum-of-squares-of-special-elements/) | Easy | 2026-12-15 |
+| 101 | [Symmetric Tree](101-symmetric-tree/) | Easy | 2026-12-15 |
+| 68 | [Text Justification](68-text-justification/) | Hard | 2026-12-15 |
+| 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-15 |
+| 3665 | [Twisted Mirror Path Count](3665-twisted-mirror-path-count/) | Medium | 2026-12-15 |
+| 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-15 |
+| 1201 | [Ugly Number III](1201-ugly-number-iii/) | Medium | 2026-12-15 |
+| 125 | [Valid Palindrome](125-valid-palindrome/) | Easy | 2026-12-15 |
+| 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-15 |
+| 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-15 |
+| 1992 | [Find All Groups of Farmland](1992-find-all-groups-of-farmland/) | Medium | 2026-12-15 |
 <!-- LEETHUB:TABLE:END -->
