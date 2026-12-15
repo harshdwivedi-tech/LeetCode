@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 91 (Easy: 29, Medium: 48, Hard: 14)
+Solved: 92 (Easy: 30, Medium: 48, Hard: 14)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -22,6 +22,7 @@ Solved: 91 (Easy: 29, Medium: 48, Hard: 14)
 | 3420 | [Count Non-Decreasing Subarrays After K Operations](3420-count-non-decreasing-subarrays-after-k-operations/) | Hard | 2026-12-15 |
 | 1267 | [Count Servers that Communicate](1267-count-servers-that-communicate/) | Medium | 2026-12-15 |
 | 3963 | [Create Grid With Exactly One Path](3963-create-grid-with-exactly-one-path/) | Easy | 2026-12-15 |
+| 1992 | [Find All Groups of Farmland](1992-find-all-groups-of-farmland/) | Medium | 2026-12-15 |
 | 3331 | [Find Subtree Sizes After Changes](3331-find-subtree-sizes-after-changes/) | Medium | 2026-12-15 |
 | 2089 | [Find Target Indices After Sorting Array](2089-find-target-indices-after-sorting-array/) | Easy | 2026-12-15 |
 | 1385 | [Find the Distance Value Between Two Arrays](1385-find-the-distance-value-between-two-arrays/) | Easy | 2026-12-15 |
@@ -96,5 +97,5 @@ Solved: 91 (Easy: 29, Medium: 48, Hard: 14)
 | 125 | [Valid Palindrome](125-valid-palindrome/) | Easy | 2026-12-15 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-15 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-15 |
-| 1992 | [Find All Groups of Farmland](1992-find-all-groups-of-farmland/) | Medium | 2026-12-15 |
+| 637 | [Average of Levels in Binary Tree](637-average-of-levels-in-binary-tree/) | Easy | 2026-12-15 |
 <!-- LEETHUB:TABLE:END -->
