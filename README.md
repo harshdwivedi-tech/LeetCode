@@ -2,13 +2,14 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 92 (Easy: 30, Medium: 48, Hard: 14)
+Solved: 93 (Easy: 30, Medium: 49, Hard: 14)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
 | 2 | [Add Two Numbers](2-add-two-numbers/) | Medium | 2026-12-15 |
 | 1357 | [Apply Discount Every n Orders](1357-apply-discount-every-n-orders/) | Medium | 2026-12-15 |
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard | 2026-12-15 |
+| 637 | [Average of Levels in Binary Tree](637-average-of-levels-in-binary-tree/) | Easy | 2026-12-15 |
 | 224 | [Basic Calculator](224-basic-calculator/) | Hard | 2026-12-15 |
 | 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-12-15 |
 | 122 | [Best Time to Buy and Sell Stock II](122-best-time-to-buy-and-sell-stock-ii/) | Medium | 2026-12-15 |
@@ -97,5 +98,5 @@ Solved: 92 (Easy: 30, Medium: 48, Hard: 14)
 | 125 | [Valid Palindrome](125-valid-palindrome/) | Easy | 2026-12-15 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-15 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-15 |
-| 637 | [Average of Levels in Binary Tree](637-average-of-levels-in-binary-tree/) | Easy | 2026-12-15 |
+| 102 | [Binary Tree Level Order Traversal](102-binary-tree-level-order-traversal/) | Medium | 2026-12-15 |
 <!-- LEETHUB:TABLE:END -->
