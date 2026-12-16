@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 94 (Easy: 30, Medium: 50, Hard: 14)
+Solved: 95 (Easy: 31, Medium: 50, Hard: 14)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -41,6 +41,7 @@ Solved: 94 (Easy: 30, Medium: 50, Hard: 14)
 | 141 | [Linked List Cycle](141-linked-list-cycle/) | Easy | 2026-12-16 |
 | 14 | [Longest Common Prefix](14-longest-common-prefix/) | Easy | 2026-12-16 |
 | 128 | [Longest Consecutive Sequence](128-longest-consecutive-sequence/) | Medium | 2026-12-16 |
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | 2026-12-16 |
 | 3105 | [Longest Strictly Increasing or Strictly Decreasing Subarray](3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy | 2026-12-16 |
 | 169 | [Majority Element](169-majority-element/) | Easy | 2026-12-16 |
 | 3041 | [Maximize Consecutive Elements in an Array After Modification](3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard | 2026-12-16 |
@@ -99,5 +100,5 @@ Solved: 94 (Easy: 30, Medium: 50, Hard: 14)
 | 125 | [Valid Palindrome](125-valid-palindrome/) | Easy | 2026-12-16 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-16 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-16 |
-| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | 2026-12-16 |
+| 530 | [Minimum Absolute Difference in BST](530-minimum-absolute-difference-in-bst/) | Easy | 2026-12-16 |
 <!-- LEETHUB:TABLE:END -->
