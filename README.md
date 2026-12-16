@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 95 (Easy: 31, Medium: 50, Hard: 14)
+Solved: 96 (Easy: 31, Medium: 51, Hard: 14)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -52,6 +52,7 @@ Solved: 95 (Easy: 31, Medium: 50, Hard: 14)
 | 88 | [Merge Sorted Array](88-merge-sorted-array/) | Easy | 2026-12-16 |
 | 21 | [Merge Two Sorted Lists](21-merge-two-sorted-lists/) | Easy | 2026-12-16 |
 | 155 | [Min Stack](155-min-stack/) | Medium | 2026-12-16 |
+| 530 | [Minimum Absolute Difference in BST](530-minimum-absolute-difference-in-bst/) | Easy | 2026-12-16 |
 | 921 | [Minimum Add to Make Parentheses Valid](921-minimum-add-to-make-parentheses-valid/) | Medium | 2026-12-16 |
 | 2256 | [Minimum Average Difference](2256-minimum-average-difference/) | Medium | 2026-12-16 |
 | 2911 | [Minimum Changes to Make K Semi-palindromes](2911-minimum-changes-to-make-k-semi-palindromes/) | Hard | 2026-12-16 |
@@ -100,5 +101,5 @@ Solved: 95 (Easy: 31, Medium: 50, Hard: 14)
 | 125 | [Valid Palindrome](125-valid-palindrome/) | Easy | 2026-12-16 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-16 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-16 |
-| 530 | [Minimum Absolute Difference in BST](530-minimum-absolute-difference-in-bst/) | Easy | 2026-12-16 |
+| 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-16 |
 <!-- LEETHUB:TABLE:END -->
