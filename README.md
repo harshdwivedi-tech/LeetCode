@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 97 (Easy: 31, Medium: 52, Hard: 14)
+Solved: 98 (Easy: 31, Medium: 53, Hard: 14)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -39,6 +39,7 @@ Solved: 97 (Easy: 31, Medium: 52, Hard: 14)
 | 55 | [Jump Game](55-jump-game/) | Medium | 2026-12-17 |
 | 45 | [Jump Game II](45-jump-game-ii/) | Medium | 2026-12-17 |
 | 141 | [Linked List Cycle](141-linked-list-cycle/) | Easy | 2026-12-17 |
+| 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | 2026-12-17 |
 | 14 | [Longest Common Prefix](14-longest-common-prefix/) | Easy | 2026-12-17 |
 | 128 | [Longest Consecutive Sequence](128-longest-consecutive-sequence/) | Medium | 2026-12-17 |
 | 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | 2026-12-17 |
@@ -102,5 +103,5 @@ Solved: 97 (Easy: 31, Medium: 52, Hard: 14)
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-17 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-17 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-17 |
-| 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | 2026-12-17 |
+| 200 | [Number of Islands](200-number-of-islands/) | Medium | 2026-12-17 |
 <!-- LEETHUB:TABLE:END -->
