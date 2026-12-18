@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 99 (Easy: 31, Medium: 53, Hard: 15)
+Solved: 100 (Easy: 31, Medium: 54, Hard: 15)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -57,6 +57,7 @@ Solved: 99 (Easy: 31, Medium: 53, Hard: 15)
 | 921 | [Minimum Add to Make Parentheses Valid](921-minimum-add-to-make-parentheses-valid/) | Medium | 2026-12-18 |
 | 2256 | [Minimum Average Difference](2256-minimum-average-difference/) | Medium | 2026-12-18 |
 | 2911 | [Minimum Changes to Make K Semi-palindromes](2911-minimum-changes-to-make-k-semi-palindromes/) | Hard | 2026-12-18 |
+| 3500 | [Minimum Cost to Divide Array Into Subarrays](3500-minimum-cost-to-divide-array-into-subarrays/) | Hard | 2026-12-18 |
 | 433 | [Minimum Genetic Mutation](433-minimum-genetic-mutation/) | Medium | 2026-12-18 |
 | 1541 | [Minimum Insertions to Balance a Parentheses String](1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium | 2026-12-18 |
 | 453 | [Minimum Moves to Equal Array Elements](453-minimum-moves-to-equal-array-elements/) | Medium | 2026-12-18 |
@@ -104,5 +105,5 @@ Solved: 99 (Easy: 31, Medium: 53, Hard: 15)
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-18 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-18 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-18 |
-| 3500 | [Minimum Cost to Divide Array Into Subarrays](3500-minimum-cost-to-divide-array-into-subarrays/) | Hard | 2026-12-18 |
+| 133 | [Clone Graph](133-clone-graph/) | Medium | 2026-12-18 |
 <!-- LEETHUB:TABLE:END -->
