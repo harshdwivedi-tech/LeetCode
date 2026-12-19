@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 101 (Easy: 32, Medium: 54, Hard: 15)
+Solved: 102 (Easy: 32, Medium: 55, Hard: 15)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -15,6 +15,7 @@ Solved: 101 (Easy: 32, Medium: 54, Hard: 15)
 | 122 | [Best Time to Buy and Sell Stock II](122-best-time-to-buy-and-sell-stock-ii/) | Medium | 2026-12-19 |
 | 102 | [Binary Tree Level Order Traversal](102-binary-tree-level-order-traversal/) | Medium | 2026-12-19 |
 | 135 | [Candy](135-candy/) | Hard | 2026-12-19 |
+| 1961 | [Check If String Is a Prefix of Array](1961-check-if-string-is-a-prefix-of-array/) | Easy | 2026-12-19 |
 | 3693 | [Climbing Stairs II](3693-climbing-stairs-ii/) | Medium | 2026-12-19 |
 | 133 | [Clone Graph](133-clone-graph/) | Medium | 2026-12-19 |
 | 106 | [Construct Binary Tree from Inorder and Postorder Traversal](106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium | 2026-12-19 |
@@ -106,5 +107,5 @@ Solved: 101 (Easy: 32, Medium: 54, Hard: 15)
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-19 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-19 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-19 |
-| 1961 | [Check If String Is a Prefix of Array](1961-check-if-string-is-a-prefix-of-array/) | Easy | 2026-12-19 |
+| 211 | [Design Add and Search Words Data Structure](211-design-add-and-search-words-data-structure/) | Medium | 2026-12-19 |
 <!-- LEETHUB:TABLE:END -->
