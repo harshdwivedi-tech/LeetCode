@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 102 (Easy: 32, Medium: 55, Hard: 15)
+Solved: 103 (Easy: 32, Medium: 55, Hard: 16)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -26,6 +26,7 @@ Solved: 102 (Easy: 32, Medium: 55, Hard: 15)
 | 3420 | [Count Non-Decreasing Subarrays After K Operations](3420-count-non-decreasing-subarrays-after-k-operations/) | Hard | 2026-12-19 |
 | 1267 | [Count Servers that Communicate](1267-count-servers-that-communicate/) | Medium | 2026-12-19 |
 | 3963 | [Create Grid With Exactly One Path](3963-create-grid-with-exactly-one-path/) | Easy | 2026-12-19 |
+| 211 | [Design Add and Search Words Data Structure](211-design-add-and-search-words-data-structure/) | Medium | 2026-12-19 |
 | 1992 | [Find All Groups of Farmland](1992-find-all-groups-of-farmland/) | Medium | 2026-12-19 |
 | 3331 | [Find Subtree Sizes After Changes](3331-find-subtree-sizes-after-changes/) | Medium | 2026-12-19 |
 | 2089 | [Find Target Indices After Sorting Array](2089-find-target-indices-after-sorting-array/) | Easy | 2026-12-19 |
@@ -107,5 +108,5 @@ Solved: 102 (Easy: 32, Medium: 55, Hard: 15)
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-19 |
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-19 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-19 |
-| 211 | [Design Add and Search Words Data Structure](211-design-add-and-search-words-data-structure/) | Medium | 2026-12-19 |
+| 212 | [Word Search II](212-word-search-ii/) | Hard | 2026-12-19 |
 <!-- LEETHUB:TABLE:END -->
