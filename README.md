@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 104 (Easy: 32, Medium: 56, Hard: 16)
+Solved: 105 (Easy: 32, Medium: 57, Hard: 16)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -98,6 +98,7 @@ Solved: 104 (Easy: 32, Medium: 56, Hard: 16)
 | 3983 | [Subsequence After One Replacement](3983-subsequence-after-one-replacement/) | Medium | 2026-12-20 |
 | 3886 | [Sum of Sortable Integers](3886-sum-of-sortable-integers/) | Hard | 2026-12-20 |
 | 2778 | [Sum of Squares of Special Elements ](2778-sum-of-squares-of-special-elements/) | Easy | 2026-12-20 |
+| 2104 | [Sum of Subarray Ranges](2104-sum-of-subarray-ranges/) | Medium | 2026-12-20 |
 | 101 | [Symmetric Tree](101-symmetric-tree/) | Easy | 2026-12-20 |
 | 68 | [Text Justification](68-text-justification/) | Hard | 2026-12-20 |
 | 42 | [Trapping Rain Water](42-trapping-rain-water/) | Hard | 2026-12-20 |
@@ -109,5 +110,5 @@ Solved: 104 (Easy: 32, Medium: 56, Hard: 16)
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-20 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-20 |
 | 212 | [Word Search II](212-word-search-ii/) | Hard | 2026-12-20 |
-| 2104 | [Sum of Subarray Ranges](2104-sum-of-subarray-ranges/) | Medium | 2026-12-20 |
+| 210 | [Course Schedule II](210-course-schedule-ii/) | Medium | 2026-12-20 |
 <!-- LEETHUB:TABLE:END -->
