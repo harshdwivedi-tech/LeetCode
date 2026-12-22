@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 106 (Easy: 33, Medium: 57, Hard: 16)
+Solved: 107 (Easy: 33, Medium: 58, Hard: 16)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -62,6 +62,7 @@ Solved: 106 (Easy: 33, Medium: 57, Hard: 16)
 | 2256 | [Minimum Average Difference](2256-minimum-average-difference/) | Medium | 2026-12-22 |
 | 2911 | [Minimum Changes to Make K Semi-palindromes](2911-minimum-changes-to-make-k-semi-palindromes/) | Hard | 2026-12-22 |
 | 3500 | [Minimum Cost to Divide Array Into Subarrays](3500-minimum-cost-to-divide-array-into-subarrays/) | Hard | 2026-12-22 |
+| 3545 | [Minimum Deletions for At Most K Distinct Characters](3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy | 2026-12-22 |
 | 433 | [Minimum Genetic Mutation](433-minimum-genetic-mutation/) | Medium | 2026-12-22 |
 | 1541 | [Minimum Insertions to Balance a Parentheses String](1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium | 2026-12-22 |
 | 453 | [Minimum Moves to Equal Array Elements](453-minimum-moves-to-equal-array-elements/) | Medium | 2026-12-22 |
@@ -111,5 +112,5 @@ Solved: 106 (Easy: 33, Medium: 57, Hard: 16)
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-22 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-22 |
 | 212 | [Word Search II](212-word-search-ii/) | Hard | 2026-12-22 |
-| 3545 | [Minimum Deletions for At Most K Distinct Characters](3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy | 2026-12-22 |
+| 39 | [Combination Sum](39-combination-sum/) | Medium | 2026-12-22 |
 <!-- LEETHUB:TABLE:END -->
