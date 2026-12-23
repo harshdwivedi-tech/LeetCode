@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 109 (Easy: 33, Medium: 59, Hard: 17)
+Solved: 110 (Easy: 34, Medium: 59, Hard: 17)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -37,6 +37,7 @@ Solved: 109 (Easy: 33, Medium: 59, Hard: 17)
 | 114 | [Flatten Binary Tree to Linked List](114-flatten-binary-tree-to-linked-list/) | Medium | 2026-12-23 |
 | 289 | [Game of Life](289-game-of-life/) | Medium | 2026-12-23 |
 | 134 | [Gas Station](134-gas-station/) | Medium | 2026-12-23 |
+| 22 | [Generate Parentheses](22-generate-parentheses/) | Medium | 2026-12-23 |
 | 274 | [H-Index](274-h-index/) | Medium | 2026-12-23 |
 | 380 | [Insert Delete GetRandom O(1)](380-insert-delete-getrandom-o1/) | Medium | 2026-12-23 |
 | 226 | [Invert Binary Tree](226-invert-binary-tree/) | Easy | 2026-12-23 |
@@ -114,5 +115,5 @@ Solved: 109 (Easy: 33, Medium: 59, Hard: 17)
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-23 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-23 |
 | 212 | [Word Search II](212-word-search-ii/) | Hard | 2026-12-23 |
-| 22 | [Generate Parentheses](22-generate-parentheses/) | Medium | 2026-12-23 |
+| 108 | [Convert Sorted Array to Binary Search Tree](108-convert-sorted-array-to-binary-search-tree/) | Easy | 2026-12-23 |
 <!-- LEETHUB:TABLE:END -->
