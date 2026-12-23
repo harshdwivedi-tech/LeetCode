@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 108 (Easy: 33, Medium: 58, Hard: 17)
+Solved: 109 (Easy: 33, Medium: 59, Hard: 17)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -74,6 +74,7 @@ Solved: 108 (Easy: 33, Medium: 58, Hard: 17)
 | 2333 | [Minimum Sum of Squared Difference](2333-minimum-sum-of-squared-difference/) | Medium | 2026-12-23 |
 | 3551 | [Minimum Swaps to Sort by Digit Sum](3551-minimum-swaps-to-sort-by-digit-sum/) | Medium | 2026-12-23 |
 | 3882 | [Minimum XOR Path in a Grid](3882-minimum-xor-path-in-a-grid/) | Medium | 2026-12-23 |
+| 52 | [N-Queens II](52-n-queens-ii/) | Hard | 2026-12-23 |
 | 200 | [Number of Islands](200-number-of-islands/) | Medium | 2026-12-23 |
 | 1569 | [Number of Ways to Reorder Array to Get Same BST](1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard | 2026-12-23 |
 | 2076 | [Process Restricted Friend Requests](2076-process-restricted-friend-requests/) | Hard | 2026-12-23 |
@@ -113,5 +114,5 @@ Solved: 108 (Easy: 33, Medium: 58, Hard: 17)
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-23 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-23 |
 | 212 | [Word Search II](212-word-search-ii/) | Hard | 2026-12-23 |
-| 52 | [N-Queens II](52-n-queens-ii/) | Hard | 2026-12-23 |
+| 22 | [Generate Parentheses](22-generate-parentheses/) | Medium | 2026-12-23 |
 <!-- LEETHUB:TABLE:END -->
