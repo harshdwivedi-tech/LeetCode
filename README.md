@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 112 (Easy: 34, Medium: 61, Hard: 17)
+Solved: 113 (Easy: 34, Medium: 62, Hard: 17)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -100,6 +100,7 @@ Solved: 112 (Easy: 34, Medium: 61, Hard: 17)
 | 1202 | [Smallest String With Swaps](1202-smallest-string-with-swaps/) | Medium | 2026-12-24 |
 | 3934 | [Smallest Unique Subarray](3934-smallest-unique-subarray/) | Hard | 2026-12-24 |
 | 909 | [Snakes and Ladders](909-snakes-and-ladders/) | Medium | 2026-12-24 |
+| 148 | [Sort List](148-sort-list/) | Medium | 2026-12-24 |
 | 54 | [Spiral Matrix](54-spiral-matrix/) | Medium | 2026-12-24 |
 | 3360 | [Stone Removal Game](3360-stone-removal-game/) | Easy | 2026-12-24 |
 | 3983 | [Subsequence After One Replacement](3983-subsequence-after-one-replacement/) | Medium | 2026-12-24 |
@@ -117,5 +118,5 @@ Solved: 112 (Easy: 34, Medium: 61, Hard: 17)
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-24 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-24 |
 | 212 | [Word Search II](212-word-search-ii/) | Hard | 2026-12-24 |
-| 148 | [Sort List](148-sort-list/) | Medium | 2026-12-24 |
+| 427 | [Construct Quad Tree](427-construct-quad-tree/) | Medium | 2026-12-24 |
 <!-- LEETHUB:TABLE:END -->
