@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 114 (Easy: 34, Medium: 63, Hard: 17)
+Solved: 115 (Easy: 35, Medium: 63, Hard: 17)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -15,6 +15,7 @@ Solved: 114 (Easy: 34, Medium: 63, Hard: 17)
 | 122 | [Best Time to Buy and Sell Stock II](122-best-time-to-buy-and-sell-stock-ii/) | Medium | 2026-12-25 |
 | 102 | [Binary Tree Level Order Traversal](102-binary-tree-level-order-traversal/) | Medium | 2026-12-25 |
 | 319 | [Bulb Switcher](319-bulb-switcher/) | Medium | 2026-12-25 |
+| 672 | [Bulb Switcher II](672-bulb-switcher-ii/) | Medium | 2026-12-25 |
 | 135 | [Candy](135-candy/) | Hard | 2026-12-25 |
 | 1961 | [Check If String Is a Prefix of Array](1961-check-if-string-is-a-prefix-of-array/) | Easy | 2026-12-25 |
 | 3693 | [Climbing Stairs II](3693-climbing-stairs-ii/) | Medium | 2026-12-25 |
@@ -119,5 +120,5 @@ Solved: 114 (Easy: 34, Medium: 63, Hard: 17)
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-25 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-25 |
 | 212 | [Word Search II](212-word-search-ii/) | Hard | 2026-12-25 |
-| 672 | [Bulb Switcher II](672-bulb-switcher-ii/) | Medium | 2026-12-25 |
+| 35 | [Search Insert Position](35-search-insert-position/) | Easy | 2026-12-25 |
 <!-- LEETHUB:TABLE:END -->
