@@ -34,6 +34,7 @@ Solved: 118 (Easy: 36, Medium: 65, Hard: 17)
 | 3963 | [Create Grid With Exactly One Path](3963-create-grid-with-exactly-one-path/) | Easy | 2026-12-27 |
 | 211 | [Design Add and Search Words Data Structure](211-design-add-and-search-words-data-structure/) | Medium | 2026-12-27 |
 | 1992 | [Find All Groups of Farmland](1992-find-all-groups-of-farmland/) | Medium | 2026-12-27 |
+| 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-12-27 |
 | 3331 | [Find Subtree Sizes After Changes](3331-find-subtree-sizes-after-changes/) | Medium | 2026-12-27 |
 | 2089 | [Find Target Indices After Sorting Array](2089-find-target-indices-after-sorting-array/) | Easy | 2026-12-27 |
 | 1385 | [Find the Distance Value Between Two Arrays](1385-find-the-distance-value-between-two-arrays/) | Easy | 2026-12-27 |
@@ -123,5 +124,4 @@ Solved: 118 (Easy: 36, Medium: 65, Hard: 17)
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-27 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-27 |
 | 212 | [Word Search II](212-word-search-ii/) | Hard | 2026-12-27 |
-| 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-12-27 |
 <!-- LEETHUB:TABLE:END -->
