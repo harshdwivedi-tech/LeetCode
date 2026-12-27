@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 117 (Easy: 36, Medium: 64, Hard: 17)
+Solved: 118 (Easy: 36, Medium: 65, Hard: 17)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -97,6 +97,7 @@ Solved: 117 (Easy: 36, Medium: 64, Hard: 17)
 | 13 | [Roman to Integer](13-roman-to-integer/) | Easy | 2026-12-27 |
 | 189 | [Rotate Array](189-rotate-array/) | Medium | 2026-12-27 |
 | 100 | [Same Tree](100-same-tree/) | Easy | 2026-12-27 |
+| 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-27 |
 | 35 | [Search Insert Position](35-search-insert-position/) | Easy | 2026-12-27 |
 | 73 | [Set Matrix Zeroes](73-set-matrix-zeroes/) | Medium | 2026-12-27 |
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | 2026-12-27 |
@@ -122,5 +123,5 @@ Solved: 117 (Easy: 36, Medium: 64, Hard: 17)
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-27 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-27 |
 | 212 | [Word Search II](212-word-search-ii/) | Hard | 2026-12-27 |
-| 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-27 |
+| 34 | [Find First and Last Position of Element in Sorted Array](34-find-first-and-last-position-of-element-in-sorted-array/) | Medium | 2026-12-27 |
 <!-- LEETHUB:TABLE:END -->
