@@ -1,33 +1,18 @@
-// 0 ms | 47.5 MB
+// 0 ms | 47.7 MB
 class Solution {
     public int[] searchRange(int[] nums, int target) {
 
-        int first = findPosition(nums, target, true);
-        int last = findPosition(nums, target, false);
-
-        return new int[]{first, last};
-    }
-
-    private int findPosition(int[] nums, int target, boolean findFirst) {
+        int first = -1;
+        int last = -1;
 
         int left = 0;
         int right = nums.length - 1;
-        int position = -1;
-
         while (left <= right) {
-
-            int mid = left + (right - left) / 2;
+            int mid = (left + right) / 2;
 
             if (nums[mid] == target) {
-
-                position = mid;
-
-                if (findFirst) {
-                    right = mid - 1;
-                } else {
-                    left = mid + 1;
-                }
-
+                first = mid;
+                right = mid - 1;
             } else if (nums[mid] < target) {
                 left = mid + 1;
             } else {
@@ -35,6 +20,22 @@ class Solution {
             }
         }
 
-        return position;
+        left = 0;
+        right = nums.length - 1;
+
+        while (left <= right) {
+            int mid = (left + right) / 2;
+
+            if (nums[mid] == target) {
+                last = mid;
+                left = mid + 1;
+            } else if (nums[mid] < target) {
+                left = mid + 1;
+            } else {
+                right = mid - 1;
+            }
+        }
+
+        return new int[]{first, last};
     }
 }
