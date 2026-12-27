@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 118 (Easy: 36, Medium: 65, Hard: 17)
+Solved: 119 (Easy: 36, Medium: 66, Hard: 17)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -124,4 +124,5 @@ Solved: 118 (Easy: 36, Medium: 65, Hard: 17)
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-27 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-27 |
 | 212 | [Word Search II](212-word-search-ii/) | Hard | 2026-12-27 |
+| 153 | [Find Minimum in Rotated Sorted Array](153-find-minimum-in-rotated-sorted-array/) | Medium | 2026-12-27 |
 <!-- LEETHUB:TABLE:END -->
