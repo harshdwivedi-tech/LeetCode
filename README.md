@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 120 (Easy: 36, Medium: 67, Hard: 17)
+Solved: 121 (Easy: 36, Medium: 68, Hard: 17)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -73,6 +73,7 @@ Solved: 120 (Easy: 36, Medium: 67, Hard: 17)
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy | 2026-12-28 |
 | 433 | [Minimum Genetic Mutation](433-minimum-genetic-mutation/) | Medium | 2026-12-28 |
 | 1541 | [Minimum Insertions to Balance a Parentheses String](1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium | 2026-12-28 |
+| 3964 | [Minimum Lights to Illuminate a Road](3964-minimum-lights-to-illuminate-a-road/) | Medium | 2026-12-28 |
 | 453 | [Minimum Moves to Equal Array Elements](453-minimum-moves-to-equal-array-elements/) | Medium | 2026-12-28 |
 | 2914 | [Minimum Number of Changes to Make Binary String Beautiful](2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium | 2026-12-28 |
 | 3505 | [Minimum Operations to Make Elements Within K Subarrays Equal](3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard | 2026-12-28 |
@@ -125,5 +126,5 @@ Solved: 120 (Easy: 36, Medium: 67, Hard: 17)
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-28 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-28 |
 | 212 | [Word Search II](212-word-search-ii/) | Hard | 2026-12-28 |
-| 3964 | [Minimum Lights to Illuminate a Road](3964-minimum-lights-to-illuminate-a-road/) | Medium | 2026-12-28 |
+| 215 | [Kth Largest Element in an Array](215-kth-largest-element-in-an-array/) | Medium | 2026-12-28 |
 <!-- LEETHUB:TABLE:END -->
