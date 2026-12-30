@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 122 (Easy: 37, Medium: 68, Hard: 17)
+Solved: 123 (Easy: 37, Medium: 68, Hard: 18)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -50,6 +50,7 @@ Solved: 122 (Easy: 37, Medium: 68, Hard: 17)
 | 392 | [Is Subsequence](392-is-subsequence/) | Easy | 2026-12-30 |
 | 55 | [Jump Game](55-jump-game/) | Medium | 2026-12-30 |
 | 45 | [Jump Game II](45-jump-game-ii/) | Medium | 2026-12-30 |
+| 2053 | [Kth Distinct String in an Array](2053-kth-distinct-string-in-an-array/) | Easy | 2026-12-30 |
 | 215 | [Kth Largest Element in an Array](215-kth-largest-element-in-an-array/) | Medium | 2026-12-30 |
 | 141 | [Linked List Cycle](141-linked-list-cycle/) | Easy | 2026-12-30 |
 | 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | 2026-12-30 |
@@ -127,5 +128,5 @@ Solved: 122 (Easy: 37, Medium: 68, Hard: 17)
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2026-12-30 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2026-12-30 |
 | 212 | [Word Search II](212-word-search-ii/) | Hard | 2026-12-30 |
-| 2053 | [Kth Distinct String in an Array](2053-kth-distinct-string-in-an-array/) | Easy | 2026-12-30 |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard | 2026-12-30 |
 <!-- LEETHUB:TABLE:END -->
