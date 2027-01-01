@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 126 (Easy: 39, Medium: 69, Hard: 18)
+Solved: 127 (Easy: 40, Medium: 69, Hard: 18)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -42,6 +42,7 @@ Solved: 126 (Easy: 39, Medium: 69, Hard: 18)
 | 2089 | [Find Target Indices After Sorting Array](2089-find-target-indices-after-sorting-array/) | Easy | 2027-01-01 |
 | 1385 | [Find the Distance Value Between Two Arrays](1385-find-the-distance-value-between-two-arrays/) | Easy | 2027-01-01 |
 | 28 | [Find the Index of the First Occurrence in a String](28-find-the-index-of-the-first-occurrence-in-a-string/) | Easy | 2027-01-01 |
+| 278 | [First Bad Version](278-first-bad-version/) | Easy | 2027-01-01 |
 | 114 | [Flatten Binary Tree to Linked List](114-flatten-binary-tree-to-linked-list/) | Medium | 2027-01-01 |
 | 289 | [Game of Life](289-game-of-life/) | Medium | 2027-01-01 |
 | 134 | [Gas Station](134-gas-station/) | Medium | 2027-01-01 |
@@ -131,5 +132,5 @@ Solved: 126 (Easy: 39, Medium: 69, Hard: 18)
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2027-01-01 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2027-01-01 |
 | 212 | [Word Search II](212-word-search-ii/) | Hard | 2027-01-01 |
-| 278 | [First Bad Version](278-first-bad-version/) | Easy | 2027-01-01 |
+| 9 | [Palindrome Number](9-palindrome-number/) | Easy | 2027-01-01 |
 <!-- LEETHUB:TABLE:END -->
