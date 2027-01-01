@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 127 (Easy: 40, Medium: 69, Hard: 18)
+Solved: 128 (Easy: 41, Medium: 69, Hard: 18)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -91,6 +91,7 @@ Solved: 127 (Easy: 40, Medium: 69, Hard: 18)
 | 52 | [N-Queens II](52-n-queens-ii/) | Hard | 2027-01-01 |
 | 200 | [Number of Islands](200-number-of-islands/) | Medium | 2027-01-01 |
 | 1569 | [Number of Ways to Reorder Array to Get Same BST](1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard | 2027-01-01 |
+| 9 | [Palindrome Number](9-palindrome-number/) | Easy | 2027-01-01 |
 | 2076 | [Process Restricted Friend Requests](2076-process-restricted-friend-requests/) | Hard | 2027-01-01 |
 | 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2027-01-01 |
 | 1352 | [Product of the Last K Numbers](1352-product-of-the-last-k-numbers/) | Medium | 2027-01-01 |
@@ -132,5 +133,5 @@ Solved: 127 (Easy: 40, Medium: 69, Hard: 18)
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2027-01-01 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2027-01-01 |
 | 212 | [Word Search II](212-word-search-ii/) | Hard | 2027-01-01 |
-| 9 | [Palindrome Number](9-palindrome-number/) | Easy | 2027-01-01 |
+| 66 | [Plus One](66-plus-one/) | Easy | 2027-01-01 |
 <!-- LEETHUB:TABLE:END -->
