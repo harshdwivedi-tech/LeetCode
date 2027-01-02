@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 130 (Easy: 42, Medium: 70, Hard: 18)
+Solved: 131 (Easy: 43, Medium: 70, Hard: 18)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -111,6 +111,7 @@ Solved: 130 (Easy: 42, Medium: 70, Hard: 18)
 | 100 | [Same Tree](100-same-tree/) | Easy | 2027-01-02 |
 | 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2027-01-02 |
 | 35 | [Search Insert Position](35-search-insert-position/) | Easy | 2027-01-02 |
+| 1796 | [Second Largest Digit in a String](1796-second-largest-digit-in-a-string/) | Easy | 2027-01-02 |
 | 73 | [Set Matrix Zeroes](73-set-matrix-zeroes/) | Medium | 2027-01-02 |
 | 3970 | [Shortest Path With At Most K Consecutive Identical Characters](3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium | 2027-01-02 |
 | 1202 | [Smallest String With Swaps](1202-smallest-string-with-swaps/) | Medium | 2027-01-02 |
@@ -135,5 +136,5 @@ Solved: 130 (Easy: 42, Medium: 70, Hard: 18)
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2027-01-02 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2027-01-02 |
 | 212 | [Word Search II](212-word-search-ii/) | Hard | 2027-01-02 |
-| 1796 | [Second Largest Digit in a String](1796-second-largest-digit-in-a-string/) | Easy | 2027-01-02 |
+| 70 | [Climbing Stairs](70-climbing-stairs/) | Easy | 2027-01-02 |
 <!-- LEETHUB:TABLE:END -->
