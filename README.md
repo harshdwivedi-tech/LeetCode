@@ -2,7 +2,7 @@
 My LeetCode problem-solving journey in Java
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 131 (Easy: 43, Medium: 70, Hard: 18)
+Solved: 132 (Easy: 43, Medium: 71, Hard: 18)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -19,6 +19,7 @@ Solved: 131 (Easy: 43, Medium: 70, Hard: 18)
 | 672 | [Bulb Switcher II](672-bulb-switcher-ii/) | Medium | 2027-01-02 |
 | 135 | [Candy](135-candy/) | Hard | 2027-01-02 |
 | 1961 | [Check If String Is a Prefix of Array](1961-check-if-string-is-a-prefix-of-array/) | Easy | 2027-01-02 |
+| 70 | [Climbing Stairs](70-climbing-stairs/) | Easy | 2027-01-02 |
 | 3693 | [Climbing Stairs II](3693-climbing-stairs-ii/) | Medium | 2027-01-02 |
 | 133 | [Clone Graph](133-clone-graph/) | Medium | 2027-01-02 |
 | 39 | [Combination Sum](39-combination-sum/) | Medium | 2027-01-02 |
@@ -136,5 +137,5 @@ Solved: 131 (Easy: 43, Medium: 70, Hard: 18)
 | 98 | [Validate Binary Search Tree](98-validate-binary-search-tree/) | Medium | 2027-01-02 |
 | 290 | [Word Pattern](290-word-pattern/) | Easy | 2027-01-02 |
 | 212 | [Word Search II](212-word-search-ii/) | Hard | 2027-01-02 |
-| 70 | [Climbing Stairs](70-climbing-stairs/) | Easy | 2027-01-02 |
+| 198 | [House Robber](198-house-robber/) | Medium | 2027-01-02 |
 <!-- LEETHUB:TABLE:END -->
